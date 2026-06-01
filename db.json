@@ -1,0 +1,7 @@
+{
+  "produtos": [
+    { "id": 1, "nome": "Notebook Pro", "preco": 4500, "categoria": "Eletrônicos", "imagemUrl": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=400" },
+    { "id": 2, "nome": "Mouse Sem Fio", "preco": 150, "categoria": "Periféricos", "imagemUrl": "https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?w=400" },
+    { "id": 3, "nome": "Teclado Mecânico", "preco": 380, "categoria": "Periféricos", "imagemUrl": "https://images.unsplash.com/photo-1618384887929-16ec33fab9ef?w=400" }
+  ]
+}
